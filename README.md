@@ -15,8 +15,8 @@
 [![Code smells](https://sonarcloud.io/api/project_badges/measure?project=vascoguita_homebrew-yapyap&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=vascoguita_homebrew-yapyap)
 
 The [Homebrew](https://brew.sh) tap for [YapYap](https://yapyap.guita.org/),
-an unofficial desktop client for WhatsApp Web. YapYap is not affiliated with
-WhatsApp or Meta.
+an unofficial WhatsApp desktop app with an AI writing assistant. YapYap is
+not affiliated with WhatsApp or Meta.
 
 ## Install
 
