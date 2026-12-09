@@ -1,10 +1,10 @@
 cask "yapyap" do
-  version "0.3.2"
-  sha256 "8671b9df842b2638d1e4d52e336a5d0e5dd5ca3d632c19da2349c1dbee2e9ed2"
+  version "0.3.3"
+  sha256 "9fa823570c589b97b36710ebd5ef8124f1d40fec57439e141642544dad92792d"
 
   url "https://github.com/vascoguita/yapyap/releases/download/v#{version}/YapYap-#{version}-mac-universal.dmg"
   name "YapYap"
-  desc "Unofficial desktop client for WhatsApp Web"
+  desc "Unofficial WhatsApp desktop app with an AI writing assistant"
   homepage "https://yapyap.guita.org/"
 
   livecheck do
