@@ -1,6 +1,6 @@
 cask "yapyap" do
-  version "1.0.0"
-  sha256 "71852a8521074fe0078ad2289065ec1baa1efd89de48af29960be75c1aadfce7"
+  version "1.1.0"
+  sha256 "55495ed1fa3b9c943e17b7162f15d08a4bdfb552606bc2ba562cde56e6636fba"
 
   url "https://github.com/vascoguita/yapyap/releases/download/v#{version}/YapYap-#{version}-mac-universal.dmg"
   name "YapYap"
